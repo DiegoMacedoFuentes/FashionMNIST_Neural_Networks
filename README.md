@@ -1,0 +1,2 @@
+# FashionMNIST_Neural_Networks
+Integrative Activity
