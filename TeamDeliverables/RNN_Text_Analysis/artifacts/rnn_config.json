@@ -1,0 +1,10 @@
+{
+  "cell": "bilstm",
+  "emb_dim": 64,
+  "units": 64,
+  "dropout": 0.3,
+  "lr": 0.003,
+  "max_len": 16,
+  "vocab_size": 231,
+  "train_time_s": 147.67684364318848
+}
